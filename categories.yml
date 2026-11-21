@@ -1,0 +1,12 @@
+- id: kyc-idv-platforms
+  name: "KYC / IDV Platforms"
+- id: document-and-biometric-verification
+  name: "Document & Biometric Verification"
+- id: kyb-business-verification
+  name: "KYB (Business Verification)"
+- id: age-verification
+  name: "Age Verification"
+- id: aml-and-sanctions-screening
+  name: "AML & Sanctions Screening"
+- id: open-source
+  name: "Open Source"

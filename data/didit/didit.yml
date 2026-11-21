@@ -1,0 +1,13 @@
+name: "Didit"
+description: "Decentralized identity verification platform allowing users to reuse verified credentials across services. Combines document and biometric verification with reusable identity proofs. Pricing is paid for businesses with free user app."
+source_url: "https://didit.me/"
+category: "KYC / IDV Platforms"
+tags:
+  - "api"
+  - "paid"
+  - "decentralized-identity"
+  - "reusable-kyc"
+  - "biometrics"
+icon_url: "https://icons.duckduckgo.com/ip3/didit.me.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://didit.me/>\n"
+updated_at: "2026-11-21 05:57"

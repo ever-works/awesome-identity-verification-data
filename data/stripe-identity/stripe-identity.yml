@@ -1,0 +1,13 @@
+name: "Stripe Identity"
+description: "Programmatic identity verification built on Stripe's payments infrastructure. Verifies government IDs and matches selfies to prevent fraud during account onboarding. Charges per successful verification with no monthly fees."
+source_url: "https://stripe.com/identity"
+category: "KYC / IDV Platforms"
+tags:
+  - "api"
+  - "paid"
+  - "biometrics"
+  - "document-verification"
+  - "payments"
+icon_url: "https://icons.duckduckgo.com/ip3/stripe.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://stripe.com/identity>\n"
+updated_at: "2026-11-21 05:57"

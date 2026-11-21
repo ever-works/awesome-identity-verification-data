@@ -1,0 +1,90 @@
+- id: api
+  name: "API"
+- id: freemium
+  name: "Freemium"
+- id: kyc
+  name: "KYC"
+- id: biometrics
+  name: "Biometrics"
+- id: document-verification
+  name: "Document Verification"
+- id: no-code
+  name: "No-Code"
+- id: paid
+  name: "Paid"
+- id: ai-powered
+  name: "AI-Powered"
+- id: fraud-detection
+  name: "Fraud Detection"
+- id: enterprise
+  name: "Enterprise"
+- id: aml
+  name: "AML"
+- id: kyb
+  name: "KYB"
+- id: payments
+  name: "Payments"
+- id: fraud-prevention
+  name: "Fraud Prevention"
+- id: digital-identity
+  name: "Digital Identity"
+- id: omnichannel
+  name: "Omnichannel"
+- id: eidas
+  name: "eIDAS"
+- id: video-identification
+  name: "Video Identification"
+- id: document-capture
+  name: "Document Capture"
+- id: decentralized-identity
+  name: "Decentralized Identity"
+- id: reusable-kyc
+  name: "Reusable KYC"
+- id: global-coverage
+  name: "Global Coverage"
+- id: business-verification
+  name: "Business Verification"
+- id: orchestration
+  name: "Orchestration"
+- id: digital-signatures
+  name: "Digital Signatures"
+- id: age-estimation
+  name: "Age Estimation"
+- id: digital-id
+  name: "Digital ID"
+- id: age-verification
+  name: "Age Verification"
+- id: e-commerce
+  name: "E-Commerce"
+- id: content-restriction
+  name: "Content Restriction"
+- id: sanctions-screening
+  name: "Sanctions Screening"
+- id: risk-intelligence
+  name: "Risk Intelligence"
+- id: identity-data
+  name: "Identity Data"
+- id: phone-identity
+  name: "Phone Identity"
+- id: sim-swap
+  name: "SIM Swap"
+- id: authentication
+  name: "Authentication"
+- id: phone-verification
+  name: "Phone Verification"
+- id: sms
+  name: "SMS"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: free
+  name: "Free"
+- id: iam
+  name: "IAM"
+- id: sso
+  name: "SSO"
+- id: openid-connect
+  name: "OpenID Connect"
+- id: oauth2
+  name: "OAuth2"
